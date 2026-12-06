@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fresh_slug_8781), committe
 | [Shortest Unique Metric Tag](./practice/python/shortest-unique-metric-tag) | Python | Medium | 2026-11-07 |
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-11-06 |
 | [The Tag Order](./practice/sql/the-tag-order) | SQL | Hard | 2026-11-04 |
-| [The Long Way Around](./practice/python/the-long-way-around) | Python | Easy | 2026-11-04 |
+| [The Long Way Around](./practice/python/the-long-way-around) | Python | Medium | 2026-11-04 |
 | [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-11-03 |
 | [Shared Category Purchasers](./practice/sql/shared-category-purchasers) | SQL | Medium | 2026-11-03 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
