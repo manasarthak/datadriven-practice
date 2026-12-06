@@ -2,7 +2,7 @@
 
 *One token per metric. Make it unambiguous.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/shortest_unique_metric_tag)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/shortest_unique_metric_tag)
 
 ## How it went
 
