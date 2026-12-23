@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fresh_slug_8781), committe
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
 | [The Long Way Around](./practice/python/the-long-way-around) | Python | Medium | 2026-11-04 |
 | [Reverse Field](./practice/python/reverse-field) | Python | Easy | 2026-11-03 |
-| [Shared Category Purchasers](./practice/sql/shared-category-purchasers) | SQL | Medium | 2026-11-03 |
+| [Kindred Carts](./practice/sql/kindred-carts) | SQL | Medium | 2026-11-03 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
 
 <!-- datadriven:index:end -->
