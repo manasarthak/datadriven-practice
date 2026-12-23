@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fresh_slug_8781), committe
 | [Shortest Unique Metric Tag](./practice/python/shortest-unique-metric-tag) | Python | Hard | 2026-11-07 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-11-06 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
-| [The Long Way Around](./practice/python/the-long-way-around) | Python | Medium | 2026-11-04 |
+| [Cold Hands](./practice/python/cold-hands) | Python | Medium | 2026-11-04 |
 | [Last Things First](./practice/python/last-things-first) | Python | Easy | 2026-11-03 |
 | [Kindred Carts](./practice/sql/kindred-carts) | SQL | Medium | 2026-11-03 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
