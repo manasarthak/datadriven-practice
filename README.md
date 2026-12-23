@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fresh_slug_8781), committe
 |---|---|---|---|
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-11-20 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-11-18 |
-| [The Merge Champion](./practice/python/the-merge-champion) | Python | Medium | 2026-11-18 |
+| [Closing Ranks](./practice/python/closing-ranks) | Python | Medium | 2026-11-18 |
 | [Passing for a Number](./practice/python/passing-for-a-number) | Python | Easy | 2026-11-16 |
 | [The Extremes](./practice/sql/the-extremes) | SQL | Medium | 2026-11-16 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-13 |
