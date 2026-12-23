@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fresh_slug_8781), committe
 | [Passing for a Number](./practice/python/passing-for-a-number) | Python | Easy | 2026-11-16 |
 | [The Extremes](./practice/sql/the-extremes) | SQL | Medium | 2026-11-16 |
 | [Radio Silence](./practice/sql/radio-silence) | SQL | Hard | 2026-11-13 |
-| [The Grid Pivot](./practice/python/the-grid-pivot) | Python | Easy | 2026-11-11 |
+| [Breaking Ranks](./practice/python/breaking-ranks) | Python | Easy | 2026-11-11 |
 | [Shortest Unique Metric Tag](./practice/python/shortest-unique-metric-tag) | Python | Hard | 2026-11-07 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-11-06 |
 | [Rough Landings](./practice/sql/rough-landings) | SQL | Medium | 2026-11-04 |
