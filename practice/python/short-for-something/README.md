@@ -1,8 +1,8 @@
-# Shortest Unique Metric Tag
+# Short for Something
 
-*One token per metric. Make it unambiguous.*
+*Too many metrics answer to CPU*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/shortest_unique_metric_tag)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/short_for_something)
 
 ## How it went
 
